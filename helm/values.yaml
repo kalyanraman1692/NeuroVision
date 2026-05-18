@@ -1,0 +1,43 @@
+replicaCount: 2
+
+backend:
+  image:
+    repository: ghcr.io/yourrepo/neurovision-backend
+    tag: latest
+  resources:
+    requests:
+      memory: "512Mi"
+      cpu: "500m"
+    limits:
+      memory: "1Gi"
+      cpu: "1000m"
+
+frontend:
+  image:
+    repository: ghcr.io/yourrepo/neurovision-frontend
+    tag: latest
+  resources:
+    requests:
+      memory: "256Mi"
+      cpu: "250m"
+    limits:
+      memory: "512Mi"
+      cpu: "500m"
+
+postgresql:
+  enabled: true
+  auth:
+    postgresPassword: "changeme"
+    username: neurovision
+    password: "changeme"
+  primary:
+    persistence:
+      size: 10Gi
+
+ingress:
+  enabled: true
+  hosts:
+    - host: neurovision.example.com
+      paths:
+        - path: /
+          pathType: Prefix

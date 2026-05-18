@@ -1,0 +1,12 @@
+apiVersion: helm.sh/v1
+kind: Chart
+metadata:
+  name: neurovision
+  version: 1.0.0
+  description: NeuroVision - Brain Tumor Detection Platform
+
+dependencies:
+  - name: postgresql
+    version: "12.x.x"
+    repository: https://charts.bitnami.com/bitnami
+    condition: postgresql.enabled

@@ -1,0 +1,6 @@
+Used Datasets to train the model
+https://www.kaggle.com/datasets/tombackert/brain-tumor-mri-data
+https://www.kaggle.com/datasets/ishans24/brain-tumor-dataset
+https://www.kaggle.com/datasets/alladisaikalyanraman/tumortrace
+https://www.kaggle.com/datasets/sartajbhuvaji/brain-tumor-classification-mri
+
